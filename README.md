@@ -1,6 +1,7 @@
 # Working with Historical Data in Excel Using Power Query and Power Pivot
 
 ## Project Overview
+[Historical Data Analysis Using Excel.docx](https://github.com/user-attachments/files/35943106/Historical.Data.Analysis.Using.Excel.docx)
 
 In this project, I explored how to manage, prepare, and analyze historical date data in Excel using data from the **TSQL2012 database**.
 
